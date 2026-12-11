@@ -1,0 +1,211 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Uthirakalyani G · Quantum information theory</title>
+  <meta name="description" content="Dr Uthirakalyani G, postdoctoral researcher in the Networked Quantum Devices Unit at OIST. Quantum information theory, fault-tolerant quantum computation.">
+  <meta name="author" content="Uthirakalyani G">
+  <meta property="og:title" content="Uthirakalyani G">
+  <meta property="og:description" content="Postdoctoral researcher at OIST working on quantum information theory and fault tolerance.">
+  <meta property="og:type" content="website">
+  <meta name="color-scheme" content="light dark">
+  <script>
+    // Set theme before first paint to avoid a flash.
+    (function () {
+      var t = null;
+      try { t = localStorage.getItem('theme'); } catch (e) {}
+      if (!t) t = matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'light';
+      document.documentElement.dataset.theme = t;
+    })();
+  </script>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Newsreader:opsz,wght@6..72,400;6..72,500&family=Schibsted+Grotesk:wght@400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="assets/css/style.css">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Ccircle cx='16' cy='16' r='13' fill='none' stroke='%236A5CE0' stroke-width='2.5'/%3E%3Cline x1='16' y1='16' x2='24' y2='7' stroke='%236A5CE0' stroke-width='2.5' stroke-linecap='round'/%3E%3C/svg%3E">
+</head>
+<body>
+  <a class="skip" href="#main">Skip to content</a>
+
+  <header class="bar">
+    <a class="bar-name" href="#top">Uthirakalyani G</a>
+    <nav aria-label="Sections">
+      <a href="#research">Research</a>
+      <a href="#publications">Publications</a>
+      <a href="#talks">Talks</a>
+      <a href="#teaching">Teaching</a>
+      <a href="#about">About</a>
+    </nav>
+    <button class="theme" type="button" aria-label="Switch colour theme" title="Switch colour theme">
+      <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="8.5"/><path d="M12 3.5a8.5 8.5 0 0 1 0 17z"/></svg>
+    </button>
+  </header>
+
+  <main id="main">
+    <section class="hero" id="top">
+      <div class="hero-text">
+        <p class="hello" lang="ta">வணக்கம்!</p>
+        <h1>Uthirakalyani&nbsp;G</h1>
+        <p class="role">Postdoctoral researcher, Networked Quantum Devices Unit, Okinawa Institute of Science and Technology</p>
+        <p class="lede">I work on quantum information theory: what noise does to quantum computation, and what it fundamentally forbids. Ask me about qubits and the monogamy of entanglement and I will not stop talking.</p>
+        <ul class="links">
+          <li><a href="https://scholar.google.com/citations?user=wGGiH2sAAAAJ&amp;hl=en">Google Scholar</a></li>
+          <li><a href="https://orcid.org/0000-0002-7708-7015">ORCID</a></li>
+          <li><a href="https://www.linkedin.com/in/uthirakalyani-g-35a53521b/">LinkedIn</a></li>
+          <li><a class="email" href="#contact" data-u="uthiraa97" data-d="gmail.com">Email</a></li>
+        </ul>
+      </div>
+
+      <figure class="bloch">
+        <canvas id="bloch" width="440" height="440" tabindex="0"
+          aria-label="Interactive Bloch sphere. Drag, or use the arrow keys, to rotate the qubit state."></canvas>
+        <figcaption>
+          <span class="ket" id="ket">|ψ⟩ = 0.92|0⟩ + 0.38e<sup>i·0.79</sup>|1⟩</span>
+          <span class="hint">Drag the qubit, or focus it and use the arrow keys.</span>
+        </figcaption>
+      </figure>
+    </section>
+
+    <section id="research" class="block">
+      <h2>Research</h2>
+      <div class="prose">
+        <p>Fault-tolerance theorems say that a quantum computer can run for arbitrarily long if its noise is below a threshold. My PhD work asked the opposite question: when noise is above some level, or resources are limited, what can a noisy quantum circuit provably <em>not</em> do? We derived converse bounds that limit how much computation survives on noisy hardware, including for circuits solving classical problems.</p>
+        <p>At OIST I work in the Networked Quantum Devices Unit, bringing the same information-theoretic tools to quantum networks and to how quantum information moves between devices.</p>
+      </div>
+      <ul class="topics">
+        <li>Fault-tolerant quantum computation</li>
+        <li>Quantum channels and noise</li>
+        <li>Entanglement and its monogamy</li>
+        <li>Quantum networks</li>
+      </ul>
+    </section>
+
+    <section id="publications" class="block">
+      <h2>Publications</h2>
+
+      <h3>Journal articles</h3>
+      <ol class="pubs" reversed>
+        <li class="pub">
+          <p class="pub-title"><a href="https://journals.aps.org/pra/abstract/10.1103/PhysRevA.108.052425">Limits of fault tolerance on resource-constrained quantum circuits for classical problems</a></p>
+          <p class="pub-authors"><strong>Uthirakalyani G</strong>, Anuj K. Nayak, Avhishek Chatterjee, Lav R. Varshney</p>
+          <p class="pub-venue"><cite>Physical Review A</cite> 108, 052425 (2023)</p>
+          <div class="pub-actions">
+            <a href="https://doi.org/10.1103/PhysRevA.108.052425">DOI</a>
+            <button type="button" class="bib" aria-expanded="false">BibTeX</button>
+          </div>
+          <pre class="bibtex" hidden>@article{G2023limits,
+  title   = {Limits of fault tolerance on resource-constrained quantum circuits for classical problems},
+  author  = {G, Uthirakalyani and Nayak, Anuj K. and Chatterjee, Avhishek and Varshney, Lav R.},
+  journal = {Physical Review A},
+  volume  = {108},
+  pages   = {052425},
+  year    = {2023},
+  doi     = {10.1103/PhysRevA.108.052425}
+}</pre>
+        </li>
+        <li class="pub">
+          <p class="pub-title"><a href="https://quantum-journal.org/papers/q-2023-08-16-1087/">A converse for fault-tolerant quantum computation</a></p>
+          <p class="pub-authors"><strong>Uthirakalyani G</strong>, Anuj K. Nayak, Avhishek Chatterjee</p>
+          <p class="pub-venue"><cite>Quantum</cite> 7, 1087 (2023)</p>
+          <div class="pub-actions">
+            <a href="https://doi.org/10.22331/q-2023-08-16-1087">DOI</a>
+            <button type="button" class="bib" aria-expanded="false">BibTeX</button>
+          </div>
+          <pre class="bibtex" hidden>@article{G2023converse,
+  title   = {A Converse for Fault-tolerant Quantum Computation},
+  author  = {G, Uthirakalyani and Nayak, Anuj K. and Chatterjee, Avhishek},
+  journal = {{Quantum}},
+  volume  = {7},
+  pages   = {1087},
+  year    = {2023},
+  doi     = {10.22331/q-2023-08-16-1087}
+}</pre>
+        </li>
+      </ol>
+
+      <h3>Posters</h3>
+      <ol class="pubs" reversed>
+        <li class="pub">
+          <p class="pub-title"><a href="https://drive.google.com/file/d/1YPILbsKEnBtq4YLjYItXRZJOP704gpL-/view?usp=drive_link">A converse for fault-tolerant computation</a></p>
+          <p class="pub-venue">JTG Summer School, IISc Bangalore, June 2023</p>
+        </li>
+      </ol>
+    </section>
+
+    <section id="talks" class="block">
+      <h2>Talks</h2>
+      <ol class="timeline">
+        <li>
+          <time datetime="2024-08">Aug 2024</time>
+          <div>
+            <p class="t-title">A converse for fault-tolerant quantum computation</p>
+            <p class="t-where">Contributed talk, International Conference on Quantum Communication, Measurement and Computing (QCMC), IIT Madras</p>
+          </div>
+        </li>
+        <li>
+          <time datetime="2024">2024</time>
+          <div>
+            <p class="t-title"><a href="https://www.youtube.com/watch?v=18qCjDblAgM&amp;t=3000s">Graduation address</a></p>
+            <p class="t-where">Convocation ceremony, IIT Madras (from 50:00)</p>
+          </div>
+        </li>
+        <li>
+          <time datetime="2024-04">Apr 2024</time>
+          <div>
+            <p class="t-title"><a href="https://www.youtube.com/watch?v=jdm5sx2j8bs">Can we fix noisy quantum computers?</a></p>
+            <p class="t-where">EE Research Scholars Symposium, IIT Madras</p>
+          </div>
+        </li>
+      </ol>
+    </section>
+
+    <section id="teaching" class="block">
+      <h2>Teaching</h2>
+      <p class="prose">Teaching assistant, Department of Electrical Engineering, IIT Madras.</p>
+      <table class="ta">
+        <thead><tr><th scope="col">Course</th><th scope="col">Terms</th></tr></thead>
+        <tbody>
+          <tr><td><span class="code">EE5110/3110</span> Probability Foundations for Electrical Engineers</td><td>Fall 2020 (UG), Fall 2023 (PG)</td></tr>
+          <tr><td><span class="code">EE5150</span> Communication Networks</td><td>Spring 2022, Spring 2023</td></tr>
+          <tr><td><span class="code">EE5151</span> Communication Techniques</td><td>Fall 2021, Fall 2022</td></tr>
+          <tr><td><span class="code">EE3005</span> Communication Systems</td><td>Spring 2020</td></tr>
+          <tr><td><span class="code">EE1102</span> Introduction to Programming</td><td>Fall 2019, Spring 2021</td></tr>
+        </tbody>
+      </table>
+    </section>
+
+    <section id="about" class="block">
+      <h2>About</h2>
+      <div class="prose">
+        <p>I received my PhD in July 2024 from the Department of Electrical Engineering at IIT Madras, advised by Prof. Avhishek Chatterjee, in the integrated MS and PhD programme. I started there on graphical models and opinion dynamics in social networks, then moved to quantum information theory and fault tolerance. Since 2025 I have been a postdoctoral researcher at OIST.</p>
+        <p>Before that I studied electronics and communication engineering at PSG College of Technology. My final-year project put image processing on an FPGA: we built Xilinx Vivado IP for object detection and segmentation that sorted defective products, such as fruit, from real-time video on a Zed board.</p>
+      </div>
+
+      <ol class="timeline cv">
+        <li><time>2025–</time><div><p class="t-title">Postdoctoral researcher</p><p class="t-where">Networked Quantum Devices Unit, OIST, Japan</p></div></li>
+        <li><time>2024</time><div><p class="t-title">Post-Doctoral Equivalent Fellow</p><p class="t-where">IIT Madras, March–September 2024</p></div></li>
+        <li><time>2019–2024</time><div><p class="t-title">Integrated MS and PhD, Electrical Engineering</p><p class="t-where">IIT Madras. Half-Time Research Assistantship, MHRD, India</p></div></li>
+        <li><time>2015–2019</time><div><p class="t-title">BE, Electronics and Communication Engineering</p><p class="t-where">PSG College of Technology. Internships at CSIR-NAL and Schneider Electric Research</p></div></li>
+      </ol>
+    </section>
+
+    <section id="contact" class="block contact">
+      <h2>Get in touch</h2>
+      <p class="prose">Write to me about a collaboration, or just to say hi.</p>
+      <p class="addr">
+        <a class="email big" href="#contact" data-u="uthiraa97" data-d="gmail.com">uthiraa97 [at] gmail [dot] com</a><br>
+        Networked Quantum Devices Unit, Level B, Lab 2, OIST<br>
+        1919-1 Tancha, Onna-son, Okinawa, Japan
+      </p>
+    </section>
+  </main>
+
+  <footer class="foot">
+    <p>Written by hand in HTML, CSS and JavaScript. The Bloch sphere is drawn on a 2D canvas with no libraries. Source on GitHub.</p>
+  </footer>
+
+  <script src="assets/js/bloch.js" defer></script>
+  <script src="assets/js/main.js" defer></script>
+</body>
+</html>
