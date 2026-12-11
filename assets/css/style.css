@@ -261,3 +261,9 @@ main { max-width: 72rem; margin: 0 auto; padding: 0 var(--gutter); }
 .foot p { margin: 0; padding-top: 2rem; border-top: 1px solid var(--rule); }
 
 .block h3.skills-h { margin-top: 2.5rem; }
+
+.id { display: flex; align-items: center; gap: 1.5rem; margin-bottom: .75rem; }
+.id h1 { margin-bottom: 0 !important; }
+.portrait { width: 140px; height: 140px; border-radius: 50%; object-fit: cover; flex: none;
+  box-shadow: 0 0 0 1px var(--rule); }
+@media (max-width: 520px) { .id { gap: 1rem; } .portrait { width: 96px; height: 96px; } }
