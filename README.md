@@ -1,4 +1,4 @@
-# uthirakalyani.github.io
+# uthiraa97.github.io
 
 Personal academic homepage of Dr Uthirakalyani G (OIST, Networked Quantum Devices Unit).
 
