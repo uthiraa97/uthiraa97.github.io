@@ -60,6 +60,15 @@
   addEventListener('scroll', onScroll, { passive: true });
   onScroll();
 
+  // Show the name in the bar only after the hero heading leaves view.
+  const h1 = document.querySelector('.hero h1');
+  if (h1 && 'IntersectionObserver' in window) {
+    new IntersectionObserver(([en]) => bar.classList.toggle('show-name', !en.isIntersecting),
+      { rootMargin: '-64px 0px 0px 0px' }).observe(h1);
+  } else {
+    bar.classList.add('show-name');
+  }
+
   const links = new Map();
   document.querySelectorAll('.bar nav a').forEach((a) => links.set(a.hash.slice(1), a));
   if ('IntersectionObserver' in window) {

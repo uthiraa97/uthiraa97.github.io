@@ -4,10 +4,10 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Uthirakalyani G · Quantum information theory</title>
-  <meta name="description" content="Dr Uthirakalyani G, postdoctoral researcher in the Networked Quantum Devices Unit at OIST. Quantum information theory, fault-tolerant quantum computation.">
+  <meta name="description" content="Dr Uthirakalyani G, postdoctoral researcher in the Networked Quantum Devices Unit at OIST. Quantum information theory, fault-tolerant quantum computation, private quantum communication.">
   <meta name="author" content="Uthirakalyani G">
   <meta property="og:title" content="Uthirakalyani G">
-  <meta property="og:description" content="Postdoctoral researcher at OIST working on quantum information theory and fault tolerance.">
+  <meta property="og:description" content="Postdoctoral researcher at OIST working on quantum information theory, fault tolerance and private quantum communication.">
   <meta property="og:type" content="website">
   <meta name="color-scheme" content="light dark">
   <script>
@@ -17,6 +17,7 @@
       try { t = localStorage.getItem('theme'); } catch (e) {}
       if (!t) t = matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'light';
       document.documentElement.dataset.theme = t;
+      document.documentElement.classList.add('js');
     })();
   </script>
   <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -35,6 +36,7 @@
       <a href="#publications">Publications</a>
       <a href="#talks">Talks</a>
       <a href="#teaching">Teaching</a>
+      <a href="#honours">Honours</a>
       <a href="#about">About</a>
     </nav>
     <button class="theme" type="button" aria-label="Switch colour theme" title="Switch colour theme">
@@ -46,13 +48,13 @@
     <section class="hero" id="top">
       <div class="hero-text">
         <h1>Uthirakalyani&nbsp;G</h1>
-        <p class="role">Postdoctoral researcher, Networked Quantum Devices Unit, Okinawa Institute of Science and Technology</p>
+        <p class="role">Postdoc at OIST, Networked Quantum Devices Unit</p>
         <p class="lede"><span lang="ta">வணக்கம்!</span> I am that nerd who chatters non-stop about Qubits and the monogamy of entanglement &lt;3</p>
         <ul class="links">
           <li><a href="https://scholar.google.com/citations?user=wGGiH2sAAAAJ&amp;hl=en">Google Scholar</a></li>
           <li><a href="https://orcid.org/0000-0002-7708-7015">ORCID</a></li>
           <li><a href="https://www.linkedin.com/in/uthirakalyani-g-35a53521b/">LinkedIn</a></li>
-          <li><a class="email" href="#contact" data-u="uthiraa97" data-d="gmail.com">Email</a></li>
+          <li><a class="email" href="#contact" data-u="uthirakalyani.gomathi" data-d="oist.jp">Email</a></li>
         </ul>
       </div>
 
@@ -69,15 +71,15 @@
     <section id="research" class="block">
       <h2>Research</h2>
       <div class="prose">
-        <p>Fault-tolerance theorems say that a quantum computer can run for arbitrarily long if its noise is below a threshold. My PhD work asked the opposite question: when noise is above some level, or resources are limited, what can a noisy quantum circuit provably <em>not</em> do? We derived converse bounds that limit how much computation survives on noisy hardware, including for circuits solving classical problems.</p>
-        <p>At OIST I work in the Networked Quantum Devices Unit, bringing the same information-theoretic tools to quantum networks and to how quantum information moves between devices. A recent example: two Pauli channels that each have zero private capacity can still carry private information when they are used together.</p>
+        <p>At OIST I work on private quantum communication, quantum differential privacy and computational quantum information theory. With Pritam Halder and David Elkouss, I showed that private communication can be activated: two Pauli channels that each have zero private capacity can still carry private information when used together.</p>
+        <p>My PhD work asked what noise forbids. Fault-tolerance theorems say a quantum computer can run for arbitrarily long if its noise is below a threshold. We derived converse bounds that show the minimum redundancy noisy hardware needs, and the limits that physical noise and circuit resources place on computation, including on circuits that solve classical problems.</p>
       </div>
       <ul class="topics">
         <li>Fault-tolerant quantum computation</li>
-        <li>Quantum channels and noise</li>
-        <li>Channel capacities and private communication</li>
-        <li>Entanglement and its monogamy</li>
-        <li>Quantum networks</li>
+        <li>Noisy quantum circuits</li>
+        <li>Quantum communication and Pauli channels</li>
+        <li>Quantum differential privacy</li>
+        <li>Quantum algorithms and complexity</li>
       </ul>
     </section>
 
@@ -161,24 +163,38 @@
       <h2>Talks</h2>
       <ol class="timeline">
         <li>
+          <time datetime="2026-03">Mar 2026</time>
+          <div>
+            <p class="t-title">Introduction to quantum algorithms</p>
+            <p class="t-where">One-day workshop on Quantum Computing Essentials, VIT Vellore</p>
+          </div>
+        </li>
+        <li>
+          <time datetime="2025-10">Oct 2025</time>
+          <div>
+            <p class="t-title">Converse for fault-tolerant quantum computation</p>
+            <p class="t-where">Selected talk, QIE 2025, OIST, Japan</p>
+          </div>
+        </li>
+        <li>
           <time datetime="2024-08">Aug 2024</time>
           <div>
             <p class="t-title">A converse for fault-tolerant quantum computation</p>
-            <p class="t-where">Contributed talk, International Conference on Quantum Communication, Measurement and Computing (QCMC), IIT Madras</p>
+            <p class="t-where">Selected talk, International Conference on Quantum Communication, Measurement and Computing (QCMC 2024), IIT Madras</p>
           </div>
         </li>
         <li>
           <time datetime="2024">2024</time>
           <div>
             <p class="t-title"><a href="https://www.youtube.com/watch?v=18qCjDblAgM&amp;t=3000s">Graduation address</a></p>
-            <p class="t-where">Convocation ceremony, IIT Madras (from 50:00)</p>
+            <p class="t-where">61st convocation, IIT Madras, speaking for the 2024 EE PhD graduating class (from 50:00)</p>
           </div>
         </li>
         <li>
           <time datetime="2024-04">Apr 2024</time>
           <div>
             <p class="t-title"><a href="https://www.youtube.com/watch?v=jdm5sx2j8bs">Can we fix noisy quantum computers?</a></p>
-            <p class="t-where">EE Research Scholars Symposium, IIT Madras</p>
+            <p class="t-where">TED-style talk, EE Research Scholars Symposium, IIT Madras. Best Presentation Award</p>
           </div>
         </li>
       </ol>
@@ -186,10 +202,11 @@
 
     <section id="teaching" class="block">
       <h2>Teaching</h2>
-      <p class="prose">Teaching assistant, Department of Electrical Engineering, IIT Madras.</p>
+      <p class="prose">Teaching assistant at OIST and in the Department of Electrical Engineering, IIT Madras.</p>
       <table class="ta">
         <thead><tr><th scope="col">Course</th><th scope="col">Terms</th></tr></thead>
         <tbody>
+          <tr><td><span class="code">OIST</span> Introduction to Quantum Cryptography</td><td>2026 (PG)</td></tr>
           <tr><td><span class="code">EE5110/3110</span> Probability Foundations for Electrical Engineers</td><td>Fall 2020 (UG), Fall 2023 (PG)</td></tr>
           <tr><td><span class="code">EE5150</span> Communication Networks</td><td>Spring 2022, Spring 2023</td></tr>
           <tr><td><span class="code">EE5151</span> Communication Techniques</td><td>Fall 2021, Fall 2022</td></tr>
@@ -199,26 +216,45 @@
       </table>
     </section>
 
+    <section id="honours" class="block">
+      <h2>Honours</h2>
+      <ol class="timeline">
+        <li><time>2024</time><div><p class="t-title">Best Presentation Award</p><p class="t-where">EE Research Scholars Symposium, IIT Madras</p></div></li>
+        <li><time>2024</time><div><p class="t-title">Graduation speaker</p><p class="t-where">Representative of the 2024 EE PhD graduating class, 61st convocation, IIT Madras</p></div></li>
+        <li><time>2024</time><div><p class="t-title">Invited participant, Frontiers of Quantum Information and Computation</p><p class="t-where">BIRS workshop 24w4006, CMI</p></div></li>
+        <li><time>2024</time><div><p class="t-title">Post-Doctoral Equivalent Fellowship</p><p class="t-where">IIT Madras, for submitting the PhD thesis within five years</p></div></li>
+        <li><time>2017</time><div><p class="t-title">INSA-IASc-NASI Summer Research Fellowship</p><p class="t-where">Selected among the national top 150</p></div></li>
+      </ol>
+    </section>
+
     <section id="about" class="block">
       <h2>About</h2>
       <div class="prose">
-        <p>I received my PhD in July 2024 from the Department of Electrical Engineering at IIT Madras, advised by Prof. Avhishek Chatterjee, in the integrated MS and PhD programme. I started there on graphical models and opinion dynamics in social networks, then moved to quantum information theory and fault tolerance. Since 2025 I have been a postdoctoral researcher at OIST.</p>
-        <p>Before that I studied electronics and communication engineering at PSG College of Technology. My final-year project put image processing on an FPGA: we built Xilinx Vivado IP for object detection and segmentation that sorted defective products, such as fruit, from real-time video on a Zed board.</p>
+        <p>I have been a postdoctoral researcher in the Networked Quantum Devices Unit at OIST since July 2025. Before that I did an integrated MS and PhD in Electrical Engineering at IIT Madras, advised by Prof. Avhishek Chatterjee. I started there on graphical models and opinion dynamics in social networks, then moved to quantum information theory and fault tolerance.</p>
+        <p>I studied electronics and communication engineering at PSG College of Technology. My final-year project put image processing on an FPGA: we built Xilinx Vivado IP for object detection and segmentation that sorted defective products, such as fruit, from real-time video on a Zed board.</p>
       </div>
 
       <ol class="timeline cv">
         <li><time>2025–</time><div><p class="t-title">Postdoctoral researcher</p><p class="t-where">Networked Quantum Devices Unit, OIST, Japan</p></div></li>
-        <li><time>2024</time><div><p class="t-title">Post-Doctoral Equivalent Fellow</p><p class="t-where">IIT Madras, March–September 2024</p></div></li>
-        <li><time>2019–2024</time><div><p class="t-title">Integrated MS and PhD, Electrical Engineering</p><p class="t-where">IIT Madras. Half-Time Research Assistantship, MHRD, India</p></div></li>
-        <li><time>2015–2019</time><div><p class="t-title">BE, Electronics and Communication Engineering</p><p class="t-where">PSG College of Technology. Internships at CSIR-NAL and Schneider Electric Research</p></div></li>
+        <li><time>2019–2024</time><div><p class="t-title">MS and PhD, Electrical Engineering</p><p class="t-where">IIT Madras. CGPA 9.2/10</p></div></li>
+        <li><time>2018</time><div><p class="t-title">Research intern</p><p class="t-where">Schneider Electric, Bengaluru. Tested low-cost Ethernet solutions with UPS systems and the reliability of cloud-based status monitoring</p></div></li>
+        <li><time>2017</time><div><p class="t-title">INSA-IASc-NASI Summer Research Fellow</p><p class="t-where">CSIR Fourth Paradigm Institute (NAL), Bengaluru. Studied the economics of wind-powered renewable-energy self-sufficiency for Tamil Nadu</p></div></li>
+        <li><time>2015–2019</time><div><p class="t-title">BE, Electronics and Communication Engineering</p><p class="t-where">PSG College of Technology. CGPA 9.06/10</p></div></li>
       </ol>
+
+      <h3 class="skills-h">Skills</h3>
+      <dl class="skills">
+        <dt>Programming</dt><dd>Python, C, C++, MATLAB</dd>
+        <dt>Tools</dt><dd>Qiskit, Git and GitHub, Xilinx Vivado, LaTeX</dd>
+        <dt>Methods</dt><dd>Information-theoretic converse bounds, probability, linear algebra, convex optimisation, mathematical modelling</dd>
+      </dl>
     </section>
 
     <section id="contact" class="block contact">
       <h2>Get in touch</h2>
       <p class="prose">Write to me about a collaboration, or just to say hi.</p>
       <p class="addr">
-        <a class="email big" href="#contact" data-u="uthiraa97" data-d="gmail.com">uthiraa97 [at] gmail [dot] com</a><br>
+        <a class="email big" href="#contact" data-u="uthirakalyani.gomathi" data-d="oist.jp">uthirakalyani.gomathi [at] oist [dot] jp</a><br>
         Networked Quantum Devices Unit, Level B, Lab 2, OIST<br>
         1919-1 Tancha, Onna-son, Okinawa, Japan
       </p>

@@ -9,7 +9,7 @@
   --step-0: 1.0625rem;
   --step-1: 1.3125rem;
   --step-2: 1.75rem;
-  --step-4: clamp(2.75rem, 6vw + 1rem, 4.5rem);
+  --step-4: clamp(2.25rem, 2.5vw + 1.25rem, 2.75rem);
 
   --measure: 66ch;
   --gutter: clamp(1.25rem, 4vw, 3rem);
@@ -87,8 +87,13 @@ p { margin: 0 0 1em; }
 }
 .bar.scrolled { border-bottom-color: var(--rule); }
 
-.bar-name { font-family: var(--serif); font-size: var(--step-1); color: var(--ink); text-decoration: none; margin-right: auto; }
-.bar nav { display: flex; gap: 1.25rem; font-size: var(--step--1); }
+.bar-name { font-family: var(--serif); font-size: var(--step-1); color: var(--ink); text-decoration: none; margin-right: auto;
+  transition: opacity .25s, transform .25s; }
+/* With JS, the bar name appears only once the hero heading has scrolled away. */
+.js .bar-name { opacity: 0; transform: translateY(4px); pointer-events: none; }
+.js .bar.show-name .bar-name { opacity: 1; transform: none; pointer-events: auto; }
+@media (prefers-reduced-motion: reduce) { .bar-name { transition: none; } }
+.bar nav { display: flex; gap: 1.1rem; font-size: var(--step--1); }
 .bar nav a { color: var(--muted); text-decoration: none; }
 .bar nav a:hover, .bar nav a[aria-current] { color: var(--ink); }
 
@@ -140,7 +145,7 @@ main { max-width: 72rem; margin: 0 auto; padding: 0 var(--gutter); }
   padding: clamp(3rem, 8vw, 6rem) 0 clamp(3rem, 6vw, 5rem);
 }
 .hello { font-size: var(--step-1); color: var(--accent-2); margin-bottom: .5rem; }
-.hero h1 { font-size: var(--step-4); letter-spacing: -0.02em; margin-bottom: 1rem; }
+.hero h1 { font-size: var(--step-4); letter-spacing: -0.01em; margin-bottom: .5rem; }
 .role { color: var(--muted); max-width: 34rem; margin-bottom: 1.5rem; }
 .lede { font-family: var(--serif); font-size: var(--step-1); line-height: 1.5; max-width: 34rem; }
 
@@ -221,6 +226,10 @@ main { max-width: 72rem; margin: 0 auto; padding: 0 var(--gutter); }
 .t-where { color: var(--muted); font-size: var(--step--1); }
 .cv { margin-top: 1.5rem; }
 
+.skills { display: grid; grid-template-columns: 7rem 1fr; gap: .5rem 1rem; margin: 0; font-size: var(--step--1); }
+.skills dt { color: var(--muted); }
+.skills dd { margin: 0; }
+
 @media (max-width: 520px) {
   .timeline li { grid-template-columns: 1fr; gap: .15rem; }
 }
@@ -250,3 +259,5 @@ main { max-width: 72rem; margin: 0 auto; padding: 0 var(--gutter); }
   color: var(--muted); font-size: var(--step--1);
 }
 .foot p { margin: 0; padding-top: 2rem; border-top: 1px solid var(--rule); }
+
+.block h3.skills-h { margin-top: 2.5rem; }
